@@ -1,0 +1,14 @@
+schema_version = "1.0.0"
+id = "huerail_lite"
+version = "1.1.0"
+name = "Mendbox HueRail Lite - Gradient Palette Texturing"
+tagline = "Color low poly models with live gradient strips"
+maintainer = "Mendbox Studio <support@mendboxstudio.com>"
+type = "add-on"
+website = "https://mendboxstudio.com/addons/huerail"
+tags = ["Material", "UV"]
+blender_version_min = "4.5.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Save atlas PNG files you choose"
